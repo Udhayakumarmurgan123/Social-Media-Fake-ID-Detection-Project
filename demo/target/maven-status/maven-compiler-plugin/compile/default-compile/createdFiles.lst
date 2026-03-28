@@ -1,2 +1,13 @@
+com\example\demo\service\HashService.class
+com\example\demo\DemoApplication.class
 com\example\demo\model\CaseHistory.class
+com\example\demo\repository\CaseRepository.class
+com\example\demo\model\Case.class
 com\example\demo\repository\CaseHistoryRepository.class
+com\example\demo\service\BlockchainService.class
+com\example\demo\repository\ProfileRepository.class
+com\example\demo\controller\CaseController.class
+com\example\demo\controller\ProfileController.class
+com\example\demo\service\MLService.class
+com\example\demo\model\Profile.class
+com\example\demo\service\ProfileService.class
